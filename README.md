@@ -1,14 +1,92 @@
 # KYARI_TEAM_R 🌱
 
-**Kyari** is an on-device plant-care app for Indian homes. Point the phone at a plant and Kyari names it, checks its leaves for problems, and tells you how to care for it. Everything runs on the phone with open-source models: no third-party API calls.
+**Kyari (क्यारी, "garden bed")** is an iPhone app that helps people in India look after the plants they keep at home: on balconies, terraces, windowsills and in rooms.
 
-This repository holds **vandana's work on Team R**: the leaf-problem model (training, label cleaning, Core ML export, evaluation), the dataset build scripts, and the **Diagnosis tab** of the iOS app, which runs the leaf model on the phone.
+Point the phone at a plant and Kyari **names it**, **checks its leaves for problems**, and gives **care advice matched to the light in your space**. Everything runs **on the phone** with **open-source models**: no third-party AI services, and your photos are not uploaded.
 
-The team's shared app repository is [space-cow-boy/Kyari](https://github.com/space-cow-boy/Kyari). `ios-app/` here is a copy of its `ios-ui-prototype` branch with the Diagnosis tab added (branch `vsb08/diagnose-screen` there).
+Built by **Team R**. This repository holds **vandana's part** of the project (leaf model, evaluation, dataset build, iOS Diagnosis tab) together with the app it plugs into.
 
 ---
 
-## Contents
+## Why Kyari
+
+- Most plant apps are made for Western homes and plants. Kyari uses **Indian plants and names** (for example Tulsi, Marigold / Genda, Money plant) and Indian seasons.
+- Care facts come from a **researched dataset of 215 plants**, where every value has a source (NC State Extension, NParks Singapore, UF/IFAS, ASPCA). If no source gives a value, the field stays empty instead of being guessed.
+- Leaf problems are caught early from a **close-up photo**, with first steps taken from a sourced table.
+- **Privacy first:** models run on the phone. Sharing photos to improve the models is opt-in, location data (EXIF) is removed, and the user can delete them.
+
+---
+
+## Features
+
+| Feature | What the user gets | State in the prototype |
+| --- | --- | --- |
+| **Add a plant** | Take or pick a photo; the app suggests the plant's name; pick its growth stage and the space it lives in | Flow built; iPhone plant-ID model being rebuilt for all 215 plants (until then the user picks the name from a list) |
+| **Diagnosis (leaf check)** | Close photo of a leaf → answer from 14 problem classes, how sure the model is, possible causes, what to look for, first steps, sources | **Working on the phone** with the leaf model (this repo) |
+| **Home: today's care** | Water, Soil and Health tasks for today, upcoming care, mark as done | Built |
+| **My Garden** | Your plants drawn in a scene of each space (balcony, terrace, room); plants can be moved between spots | Built; 3D plant renders for 10 plants, 4 growth stages each |
+| **Spaces and sunlight** | Add a space, say which side the sun comes from, set the hours of direct sun with a slider | Built |
+| **Find plants for my space** | Three questions (space, kind of plant, care time) → plants that suit that light | Built |
+| **Plant profile and growth journey** | Care facts, Hindi name, pet safety, photos over time with a day count and a replay | Built |
+| **Colour variants** | "Which colour is yours?" for plants with several flower or leaf colours | Idea; draft data |
+| **Data sharing** | Opt-in photo sharing to improve the models | Spec written |
+
+---
+
+## The prototype
+
+The iOS app is written in **SwiftUI** (iOS 17+) and follows the team's **Figma** design (UI page, iPhone frame 402 × 874 pt). It has three tabs:
+
+| Tab | Screens |
+| --- | --- |
+| **Home** | Greeting, today's Water / Soil / Health cards, care sheets, upcoming care, "No plants yet" start |
+| **My Garden** | Spaces with plant scenes, add a space, sunlight setup, plant profile, growth journey |
+| **Diagnosis** | Pick a plant → camera → analysing → report, past reports (see [iOS Diagnosis tab](#ios-diagnosis-tab)) |
+
+Other flows: sign-in (Google / Apple buttons, no account service yet), first-plant onboarding (growth-stage question), add plant (camera → name → stage → space), and Find plants.
+
+Design: warm off-white background, Kyari green (`#0B6B35`) for buttons, SF Pro Rounded Heavy headings, a sprout mascot, and Blender-rendered plants. Colours live in one place (`ios-app/Kyari/App/Theme.swift`).
+
+An Android test app (Kotlin, ONNX Runtime) is used by the team to try the same models; it is not in this repository.
+
+---
+
+## How it works
+
+```
+ Photo (camera or library)
+        │
+        ├──► Plant ID model ──► plant name ──► care facts from the 215-plant dataset
+        │     BioCLIP 2, zero-shot
+        │
+        └──► Leaf model ─────► 1 of 14 leaf problems + confidence ──► causes & first steps
+              BioCLIP 2, fine-tuned                                    (sourced table)
+ All on the phone: Core ML (iPhone) / ONNX (Android). No photo leaves the phone.
+```
+
+### The models
+
+| Model | What it does | How it is built | Score |
+| --- | --- | --- | --- |
+| **Plant ID** | Names the plant from a photo | **BioCLIP 2** (ViT-L/14, open-source, trained on the Tree of Life), used **zero-shot** over the plant list, so no training is needed | iPhone Core ML: **95.7% top-1**, 96.7% top-3 on 92 real phone photos (164-plant list) |
+| **Leaf problem** | Says what is wrong with a leaf | BioCLIP 2 with the **last 8 transformer blocks fine-tuned** on about 106,000 leaf photos from 60+ open datasets, 14 classes; exported to Core ML, 8-bit | Phone photos: **90.9% top-1** (88 photos); outside photos: **69.7% top-1** (2,347 photos from datasets never used in training) |
+
+The 14 leaf classes: Healthy, Leaf spot, Leaf blight, Leaf curl, Yellowing, Scorch and dry leaf, Rot and wilt, Powdery mildew, Downy mildew, Rust, Mosaic virus, Insect chewing damage, Visible pests, and Not a leaf or unclear.
+
+"Outside" photos are the honest test: they come from datasets the model never saw. The weakest class is **Yellowing** (14% on outside photos); [`docs/model-improvements.md`](docs/model-improvements.md) explains why and what we are doing about it.
+
+### The data
+
+| Data | Size | Notes |
+| --- | --- | --- |
+| Plant care dataset | 215 plants | Light, watering, soil, pot, fertiliser, pests, pet toxicity, Hindi names, India seasons; every value sourced |
+| Leaf training set | about 106,000 photos, 14 classes | 60+ open datasets, cleaned and relabelled (see `leaf-model/VEE_CHANGES.md` and `dataset-build/`) |
+| Real phone test photos | 88 labelled leaf photos, 92 plant photos | Taken by the team at home; used only for testing, never for training |
+| Causes and solutions | 33 rows | Cause, signs, first steps, when to get help, with sources (RHS, Clemson HGIC, UC IPM, NC State, ...) |
+
+---
+
+## What is in this repository
 
 | Folder | What's in it |
 | --- | --- |
@@ -45,7 +123,7 @@ KYARI_TEAM_R/
 
 ---
 
-## Leaf-problem model
+## Leaf model: details and newer runs
 
 - **Base:** BioCLIP 2 (ViT-L/14), image encoder only.
 - **A:** frozen base + new `Linear(768→14)` head. **B:** last 8 transformer blocks + head fine-tuned (the one used in the app).
