@@ -1,0 +1,332 @@
+[
+ {
+  "class": "Healthy",
+  "cause": "None seen",
+  "signs_to_check": "No spots, holes, insects or colour change; new leaves look normal",
+  "first_steps": "Keep the usual care routine",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "",
+  "note": ""
+ },
+ {
+  "class": "Leaf spot",
+  "cause": "Fungal leaf spot",
+  "signs_to_check": "Brown or black spots, often with a yellow edge or rings; spots dry",
+  "first_steps": "Pick off spotted leaves (when dry) and bin them; water the soil not the leaves; give more air and space",
+  "if_it_continues": "Copper soap or a fungicide labelled for the plant protects new leaves; it does not cure spotted ones",
+  "when_to_give_up_or_get_help": "Most leaves spotted and new leaves also spotting",
+  "sources": "https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant ; https://hgic.clemson.edu/factsheet/houseplant-diseases-disorders/",
+  "note": ""
+ },
+ {
+  "class": "Leaf spot",
+  "cause": "Bacterial leaf spot",
+  "signs_to_check": "Dark greasy or water-soaked spots, sometimes with a yellow halo; may smell",
+  "first_steps": "Remove spotted leaves when dry; keep leaves dry; do not mist; clean scissors after use",
+  "if_it_continues": "Sprays help little against bacteria; copper may protect healthy leaves only",
+  "when_to_give_up_or_get_help": "Stem turns soft or many leaves fall: discard to protect other plants",
+  "sources": "https://hgic.clemson.edu/factsheet/houseplant-diseases/ ; https://content.ces.ncsu.edu/publication/leaf-spotting-bacteria-on-ornamentals",
+  "note": ""
+ },
+ {
+  "class": "Leaf spot",
+  "cause": "Algal spot (on tea, guava and similar)",
+  "signs_to_check": "Raised orange-rust velvety spots on top of the leaf",
+  "first_steps": "Remove badly spotted leaves; improve air and sunlight",
+  "if_it_continues": "Copper spray if spreading",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://hgic.clemson.edu/factsheet/houseplant-diseases-disorders/",
+  "note": "Seen in our training photos as tea red spot and guava red rust"
+ },
+ {
+  "class": "Leaf blight",
+  "cause": "Fungal blight",
+  "signs_to_check": "Large brown dead areas that spread fast, often after wet weather",
+  "first_steps": "Cut off blighted leaves and stems; keep foliage dry; more air flow",
+  "if_it_continues": "Copper soap or a labelled fungicide after pruning to protect new growth",
+  "when_to_give_up_or_get_help": "Main stem affected or whole plant browning",
+  "sources": "https://hgic.clemson.edu/factsheet/houseplant-diseases-disorders/ ; https://www.uky.edu/Ag/Entomology/PSEP/cat19disease.html",
+  "note": ""
+ },
+ {
+  "class": "Leaf blight",
+  "cause": "Bacterial blight",
+  "signs_to_check": "Fast-spreading wet dark patches, sometimes slimy",
+  "first_steps": "Remove affected parts when dry; bin them; disinfect tools",
+  "if_it_continues": "Chemical sprays are not very effective",
+  "when_to_give_up_or_get_help": "Badly infected plants: discard",
+  "sources": "https://content.ces.ncsu.edu/publication/leaf-spotting-bacteria-on-ornamentals ; https://pddc.wisc.edu/wp-content/uploads/sites/39/2026/01/GardenExpo-DiseasesofHouseplants-Handout6.pdf",
+  "note": ""
+ },
+ {
+  "class": "Powdery mildew",
+  "cause": "Powdery mildew fungus",
+  "signs_to_check": "White powder on top of leaves and shoots that rubs off",
+  "first_steps": "Move to more sun and air; remove worst leaves; avoid crowding",
+  "if_it_continues": "Horticultural oil or neem oil spray (every 7 days to clear, 14 days to protect)",
+  "when_to_give_up_or_get_help": "Rose and similar plants may need regular protection in the mildew season",
+  "sources": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-ornamentals/ ; https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/powdery-mildew/",
+  "note": "Shade and moderate temperatures favour it"
+ },
+ {
+  "class": "Downy mildew",
+  "cause": "Downy mildew (fungus-like)",
+  "signs_to_check": "Yellow patches on top, grey or purple fuzz underneath, worse in wet weather",
+  "first_steps": "Remove affected leaves; water in the morning at the base; more spacing and air",
+  "if_it_continues": "Home fungicides work poorly; rely on keeping leaves dry",
+  "when_to_give_up_or_get_help": "Plant keeps getting it every wet season: replace with a resistant kind",
+  "sources": "https://www.rhs.org.uk/disease/downy-mildews",
+  "note": ""
+ },
+ {
+  "class": "Rust",
+  "cause": "Rust fungus",
+  "signs_to_check": "Orange, brown or yellow powdery bumps, mostly under the leaf; pale spots on top",
+  "first_steps": "Remove leaves with bumps; keep leaves dry; more air",
+  "if_it_continues": "Labelled fungicide on new growth if it keeps spreading",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://www.rhs.org.uk/disease/rust-diseases",
+  "note": ""
+ },
+ {
+  "class": "Mosaic virus",
+  "cause": "Plant virus (often spread by aphids or whiteflies)",
+  "signs_to_check": "Light and dark green patchwork, yellow streaks or rings; may be stunted",
+  "first_steps": "No cure. Separate the plant; control aphids and whiteflies on nearby plants; clean tools; wash hands",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "Spreading or plant weak: discard. Some mild mosaics (for example abutilon) cause no real harm",
+  "sources": "https://ipm.ucanr.edu/home-and-landscape/viruses-trees-and-shrubs/ ; https://extension.psu.edu/virus-diseases ; https://extension.umd.edu/resource/virus-diseases-flowers",
+  "note": ""
+ },
+ {
+  "class": "Leaf curl",
+  "cause": "Leaf curl virus (spread by whiteflies)",
+  "signs_to_check": "Leaves curl, pucker and thicken; new leaves small; whiteflies under leaves",
+  "first_steps": "No cure for the virus; control whiteflies (yellow sticky traps, water spray, neem oil); remove badly curled shoots",
+  "if_it_continues": "Neem oil 2 to 3 percent (20 to 30 ml per litre with a little soap) is used in Indian crop advice; test on a few leaves first",
+  "when_to_give_up_or_get_help": "Whole plant curled and stunted: discard",
+  "sources": "https://www.frontiersin.org/articles/10.3389/fmicb.2022.899512/full ; https://agritech.tnau.ac.in/crop_protection/pdf/2023/CPPS-PSR-August%202023.pdf",
+  "note": "Chilli leaf curl virus is spread only by the whitefly Bemisia tabaci"
+ },
+ {
+  "class": "Leaf curl",
+  "cause": "Thrips or mites",
+  "signs_to_check": "Upward or downward curl with silvery marks, tiny dots or fine webbing",
+  "first_steps": "Look under the leaf with a magnifier; wash leaves with water; remove worst shoots",
+  "if_it_continues": "Neem oil spray in rotation is used in Indian chilli trials",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://www.frontiersin.org/articles/10.3389/fmicb.2022.899512/full",
+  "note": ""
+ },
+ {
+  "class": "Leaf curl",
+  "cause": "Heat, strong sun or dry soil",
+  "signs_to_check": "Leaves curl inward on hot afternoons and recover in the evening",
+  "first_steps": "Water deeply; give afternoon shade; mulch the pot",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
+  "note": "Check the app's weather and watering log before blaming a disease"
+ },
+ {
+  "class": "Insect chewing damage",
+  "cause": "Caterpillars",
+  "signs_to_check": "Irregular holes or eaten edges; droppings; webbed or rolled leaves",
+  "first_steps": "Hand-pick caterpillars; open rolled leaves; a few holes on a healthy plant are fine",
+  "if_it_continues": "Bt (Bacillus thuringiensis kurstaki) spray kills only caterpillars and works best on small ones",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://ipm.ucanr.edu/home-and-landscape/foliage-feeding-caterpillars/",
+  "note": ""
+ },
+ {
+  "class": "Insect chewing damage",
+  "cause": "Snails and slugs",
+  "signs_to_check": "Ragged holes, slime trails, damage at night",
+  "first_steps": "Hand-pick at night; remove hiding places; board trap",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://cdpr.ca.gov/wp-content/uploads/2024/10/garden_ipm_factsheet-1.pdf",
+  "note": "Common in the monsoon"
+ },
+ {
+  "class": "Insect chewing damage",
+  "cause": "Leaf miners",
+  "signs_to_check": "Wavy pale trails inside the leaf",
+  "first_steps": "Remove mined leaves",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "",
+  "note": "Seen in our training photos (coffee, lemon, jackfruit)"
+ },
+ {
+  "class": "Visible pests",
+  "cause": "Mealybugs",
+  "signs_to_check": "White cottony clumps in leaf joints and under leaves; sticky leaves",
+  "first_steps": "Wipe off with a cotton bud dipped in rubbing alcohol; separate the plant",
+  "if_it_continues": "Neem oil 3 percent used in Indian crop advice; repeat every 1 to 3 weeks",
+  "when_to_give_up_or_get_help": "Heavy infestation on a small plant: discard",
+  "sources": "https://agritech.tnau.ac.in/crop_protection/pdf/2023/CPPS-PSR-August%202023.pdf ; https://ipm.ucanr.edu/PMG/PESTNOTES/pn74108.html",
+  "note": ""
+ },
+ {
+  "class": "Visible pests",
+  "cause": "Scale insects",
+  "signs_to_check": "Small brown or white bumps on stems and veins that do not move; sticky leaves",
+  "first_steps": "Scrape off; wipe with alcohol; prune heavily infested shoots",
+  "if_it_continues": "Horticultural oil spray",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74108.html",
+  "note": ""
+ },
+ {
+  "class": "Visible pests",
+  "cause": "Aphids",
+  "signs_to_check": "Clusters of small green, black or white insects on new shoots; sticky leaves; ants",
+  "first_steps": "Wash off with a strong water spray; control ants",
+  "if_it_continues": "Insecticidal soap or neem oil",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://ipm.ucanr.edu/home-and-landscape/sooty-mold/ ; https://extension.umd.edu/resource/virus-diseases-flowers",
+  "note": "Aphids also spread mosaic viruses"
+ },
+ {
+  "class": "Visible pests",
+  "cause": "Whiteflies",
+  "signs_to_check": "Tiny white flies that rise when the plant is shaken; yellowing",
+  "first_steps": "Yellow sticky traps; wash undersides",
+  "if_it_continues": "Neem oil 3 percent with soap (Indian crop advice); test first",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://ipm.ucanr.edu/legacy_assets/pdf/pestnotes/pnwhiteflies.pdf ; https://agritech.tnau.ac.in/crop_protection/pdf/2023/CPPS-PSR-August%202023.pdf",
+  "note": "Whiteflies spread leaf curl viruses"
+ },
+ {
+  "class": "Visible pests",
+  "cause": "Spider mites",
+  "signs_to_check": "Fine webbing; tiny dots on leaves; speckled, dull leaves; worse in dry heat",
+  "first_steps": "Wash leaves with water often; raise humidity",
+  "if_it_continues": "Neem or horticultural oil",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://www.frontiersin.org/articles/10.3389/fmicb.2022.899512/full",
+  "note": ""
+ },
+ {
+  "class": "Yellowing",
+  "cause": "Overwatering or poor drainage",
+  "signs_to_check": "Lower and inner leaves yellow; soil stays wet; may wilt even when wet",
+  "first_steps": "Let the soil dry; check the pot has drainage holes; water less often",
+  "if_it_continues": "Repot in fresh well-drained mix",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://extension.umd.edu/resource/overwatered-indoor-plants ; https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html",
+  "note": "Check the app's watering log first"
+ },
+ {
+  "class": "Yellowing",
+  "cause": "Underwatering",
+  "signs_to_check": "Yellow then crisp leaves; soil dry and pulling away from the pot",
+  "first_steps": "Water deeply until it drains; then follow the schedule",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
+  "note": ""
+ },
+ {
+  "class": "Yellowing",
+  "cause": "Old age",
+  "signs_to_check": "Only one or two of the oldest bottom leaves turn yellow and drop",
+  "first_steps": "Normal; remove the old leaf",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://monroe.cce.cornell.edu/resources/houseplant-foliage-yellowing",
+  "note": ""
+ },
+ {
+  "class": "Yellowing",
+  "cause": "Too little light",
+  "signs_to_check": "Pale or yellow leaves, long weak stems, leaning to the window",
+  "first_steps": "Move to brighter light (match the plant's light level)",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://extension.umd.edu/resources/yard-garden/indoor-plants/indoor-plant-problems-nonliving",
+  "note": ""
+ },
+ {
+  "class": "Yellowing",
+  "cause": "Nutrient shortage",
+  "signs_to_check": "Yellow between veins or all over on older leaves; no feeding for months",
+  "first_steps": "Feed with a balanced fertiliser at half strength in the growing season",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://monroe.cce.cornell.edu/resources/houseplant-foliage-yellowing",
+  "note": ""
+ },
+ {
+  "class": "Scorch and dry leaf",
+  "cause": "Too much sun",
+  "signs_to_check": "Bleached or brown patches on the leaves facing the sun",
+  "first_steps": "Move away from direct afternoon sun",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants",
+  "note": ""
+ },
+ {
+  "class": "Scorch and dry leaf",
+  "cause": "Dry soil or dry air",
+  "signs_to_check": "Brown crisp tips and edges",
+  "first_steps": "Water more regularly; group plants or use a pebble tray",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
+  "note": ""
+ },
+ {
+  "class": "Scorch and dry leaf",
+  "cause": "Fertiliser salt build-up",
+  "signs_to_check": "Brown tips; white crust on the soil or pot rim",
+  "first_steps": "Flush the pot with plenty of water; feed less",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://ipm.missouri.edu/meg/2019/1/houseplantProblems/index.cfm ; https://hgic.clemson.edu/factsheet/houseplant-diseases-disorders/",
+  "note": ""
+ },
+ {
+  "class": "Scorch and dry leaf",
+  "cause": "Tap water sensitivity",
+  "signs_to_check": "Brown tips on spider plant, dracaena, calathea",
+  "first_steps": "Use rain or filtered water, or let tap water stand",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://yardandgarden.extension.iastate.edu/faq/why-does-my-houseplant-have-brown-leaf-tips-and-edges",
+  "note": ""
+ },
+ {
+  "class": "Rot and wilt",
+  "cause": "Root rot from overwatering",
+  "signs_to_check": "Wilting with wet soil; roots brown, mushy and smelly instead of white and firm",
+  "first_steps": "Take the plant out and look at the roots; cut off rotten roots; repot in fresh dry mix; water less",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "Most roots rotten or stem base soft: take healthy cuttings and discard the rest",
+  "sources": "https://yardandgarden.extension.iastate.edu/article/2014/02-14/rootrot.html ; https://hgic.clemson.edu/factsheet/houseplant-diseases/ ; https://extension.illinois.edu/sites/default/files/troubleshooting_houseplants_0.pdf",
+  "note": ""
+ },
+ {
+  "class": "Rot and wilt",
+  "cause": "Underwatering",
+  "signs_to_check": "Wilting with bone-dry soil; recovers within hours of watering",
+  "first_steps": "Water deeply",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "https://extension.illinois.edu/sites/default/files/troubleshooting_houseplants_0.pdf",
+  "note": "The app can tell these apart using the watering log"
+ },
+ {
+  "class": "Not a leaf or unclear",
+  "cause": "Photo problem",
+  "signs_to_check": "Blurred, too dark, flower only, or no leaf",
+  "first_steps": "Ask for a new photo: one leaf, in daylight, filling the frame, top and underside",
+  "if_it_continues": "",
+  "when_to_give_up_or_get_help": "",
+  "sources": "",
+  "note": ""
+ }
+]

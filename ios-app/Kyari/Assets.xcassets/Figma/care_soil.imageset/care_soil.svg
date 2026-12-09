@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48.16" height="48.16" viewBox="0 0 48.16 48.16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Art" clip-path="url(#clip0_0_90)">
+<path id="Vector" d="M34.4 0H13.76C6.16056 0 0 6.16056 0 13.76V34.4C0 41.9994 6.16056 48.16 13.76 48.16H34.4C41.9994 48.16 48.16 41.9994 48.16 34.4V13.76C48.16 6.16056 41.9994 0 34.4 0Z" fill="#FDEBD8"/>
+<path id="Vector_2" d="M24.08 25.8V18.92" stroke-width="2.236" stroke-linecap="round" stroke="#43A047"/>
+<path id="Vector_3" d="M24.08 20.64C24.08 15.48 20.64 12.9 16.34 12.9C16.34 17.2 18.92 20.64 24.08 20.64Z" fill="#43A047"/>
+<path id="Vector_4" d="M24.08 18.92C24.08 13.76 27.52 11.18 31.82 11.18C31.82 15.48 29.24 18.92 24.08 18.92Z" fill="#66BB6A"/>
+<path id="Vector_5" d="M33.54 24.94H14.62C13.4326 24.94 12.47 25.9026 12.47 27.09V27.95C12.47 29.1374 13.4326 30.1 14.62 30.1H33.54C34.7274 30.1 35.69 29.1374 35.69 27.95V27.09C35.69 25.9026 34.7274 24.94 33.54 24.94Z" fill="#F6C9A0" stroke-width="2.236" stroke="#B5651D"/>
+<path id="Vector_6" d="M14.62 30.1L16.34 37.84H31.82L33.54 30.1" fill="#F6C9A0"/>
+<path id="Vector_7" d="M14.62 30.1L16.34 37.84H31.82L33.54 30.1" stroke-width="2.236" stroke-linejoin="round" stroke="#B5651D"/>
+</g>
+<defs>
+<clipPath id="clip0_0_90">
+<rect width="48.16" height="48.16" fill="white"/>
+</clipPath>
+</defs>
+</svg>

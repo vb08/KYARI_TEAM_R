@@ -1,0 +1,669 @@
+file,class,plant,source,original,licence
+train/Healthy/Banana_Bush__kaggleflower__00001.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0000.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00002.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0001.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00003.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0002.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00004.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0003.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00005.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0004.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00006.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0005.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00007.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0006.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00008.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0007.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00009.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0008.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00010.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0009.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00011.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0010.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00012.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0011.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00013.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0012.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00014.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0013.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00015.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0014.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00016.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0015.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00017.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0016.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00018.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0017.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00019.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0018.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00020.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0019.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00021.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0020.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00022.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0021.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00023.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0022.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00024.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0023.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00025.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0024.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00026.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0025.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00027.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0026.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00028.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0027.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00029.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0028.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00030.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0029.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00031.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0030.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00032.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0031.jpg,MIT
+train/Healthy/Banana_Bush__kaggleflower__00033.jpg,Healthy,Banana_Bush,kaggleflower,banana_bush/healthy/0032.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00034.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0000.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00035.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0001.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00036.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0002.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00037.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0003.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00038.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0004.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00039.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0005.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00040.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0006.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00041.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0007.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00042.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0008.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00043.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0009.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00044.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0010.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00045.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0011.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00046.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0012.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00047.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0013.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00048.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0014.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00049.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0015.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00050.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0016.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00051.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0017.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00052.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0018.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00053.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0019.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00054.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0020.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00055.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0021.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00056.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0022.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00057.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0023.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00058.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0024.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00059.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0025.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00060.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0026.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00061.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0027.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00062.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0028.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00063.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0029.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00064.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0030.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00065.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0031.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00066.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0032.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00067.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0033.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00068.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0034.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00069.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0035.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00070.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0036.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00071.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0037.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00072.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0038.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00073.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0039.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00074.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0040.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00075.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0041.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00076.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0042.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00077.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0043.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00078.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0044.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00079.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0045.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00080.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0046.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00081.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0047.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00082.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0048.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00083.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0049.jpg,MIT
+train/Scorch and dry leaf/Banana_Bush__kaggleflower__00084.jpg,Scorch and dry leaf,Banana_Bush,kaggleflower,banana_bush/scorch/0050.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00085.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0000.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00086.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0001.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00087.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0002.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00088.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0003.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00089.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0004.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00090.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0005.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00091.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0006.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00092.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0007.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00093.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0008.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00094.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0009.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00095.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0010.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00096.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0011.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00097.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0012.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00098.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0013.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00099.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0014.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00100.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0015.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00101.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0016.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00102.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0017.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00103.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0018.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00104.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0019.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00105.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0020.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00106.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0021.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00107.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0022.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00108.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0023.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00109.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0024.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00110.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0025.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00111.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0026.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00112.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0027.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00113.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0028.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00114.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0029.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00115.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0030.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00116.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0031.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00117.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0032.jpg,MIT
+train/Yellowing/Banana_Bush__kaggleflower__00118.jpg,Yellowing,Banana_Bush,kaggleflower,banana_bush/yld/0033.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00001.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0000.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00002.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0001.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00003.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0002.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00004.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0003.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00005.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0004.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00006.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0005.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00007.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0006.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00008.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0007.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00009.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0008.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00010.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0009.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00011.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0010.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00012.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0011.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00013.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0012.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00014.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0013.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00015.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0014.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00016.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0015.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00017.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0016.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00018.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0017.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00019.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0018.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00020.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0019.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00021.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0020.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00022.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0021.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00023.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0022.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00024.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0023.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00025.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0024.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00026.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0025.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00027.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0026.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00028.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0027.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00029.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0028.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00030.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0029.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00031.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0030.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00032.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0031.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00033.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0032.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00034.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0033.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00035.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0034.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00036.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0035.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00037.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0036.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00038.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0037.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00039.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0038.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00040.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0039.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00041.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0040.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00042.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0041.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00043.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0042.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00044.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0043.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00045.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0044.jpg,MIT
+train/Healthy/Crape_Jasmine_Chandni__kaggleflower__00046.jpg,Healthy,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/healthy/0045.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00047.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0000.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00048.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0001.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00049.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0002.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00050.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0003.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00051.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0004.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00052.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0005.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00053.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0006.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00054.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0007.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00055.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0008.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00056.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0009.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00057.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0010.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00058.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0011.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00059.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0012.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00060.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0013.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00061.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0014.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00062.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0015.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00063.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0016.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00064.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0017.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00065.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0018.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00066.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0019.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00067.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0020.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00068.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0021.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00069.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0022.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00070.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0023.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00071.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0024.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00072.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0025.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00073.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0026.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00074.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0027.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00075.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0028.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00076.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0029.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00077.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0030.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00078.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0031.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00079.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0032.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00080.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0033.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00081.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0034.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00082.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0035.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00083.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0036.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00084.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0037.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00085.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0038.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00086.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0039.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00087.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0040.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00088.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0041.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00089.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0042.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00090.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0043.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00091.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0044.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00092.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0045.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00093.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0046.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00094.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0047.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00095.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0048.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00096.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0049.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00097.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0050.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00098.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0051.jpg,MIT
+train/Insect chewing damage/Crape_Jasmine_Chandni__kaggleflower__00099.jpg,Insect chewing damage,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/insect_bite/0052.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00100.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0000.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00101.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0001.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00102.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0002.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00103.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0003.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00104.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0004.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00105.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0005.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00106.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0006.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00107.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0007.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00108.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0008.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00109.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0009.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00110.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0010.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00111.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0011.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00112.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0012.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00113.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0013.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00114.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0014.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00115.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0015.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00116.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0016.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00117.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0017.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00118.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0018.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00119.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0019.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00120.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0020.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00121.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0021.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00122.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0022.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00123.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0023.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00124.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0024.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00125.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0025.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00126.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0026.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00127.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0027.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00128.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0028.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00129.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0029.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00130.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0030.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00131.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0031.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00132.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0032.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00133.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0033.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00134.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0034.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00135.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0035.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00136.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0036.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00137.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0037.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00138.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0038.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00139.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0039.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00140.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0040.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00141.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0041.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00142.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0042.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00143.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0043.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00144.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0044.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00145.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0045.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00146.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0046.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00147.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0047.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00148.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0048.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00149.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0049.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00150.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0050.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00151.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0051.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00152.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0052.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00153.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0053.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00154.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0054.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00155.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0055.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00156.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0056.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00157.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0057.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00158.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0058.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00159.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0059.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00160.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0060.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00161.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0061.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00162.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0062.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00163.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0063.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00164.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0064.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00165.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0065.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00166.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0066.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00167.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0067.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00168.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0068.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00169.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0069.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00170.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0070.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00171.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0071.jpg,MIT
+train/Yellowing/Crape_Jasmine_Chandni__kaggleflower__00172.jpg,Yellowing,Crape_Jasmine_Chandni,kaggleflower,crape_jasmine/yld/0072.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00001.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0000.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00002.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0001.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00003.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0002.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00004.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0003.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00005.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0004.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00006.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0005.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00007.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0006.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00008.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0007.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00009.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0008.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00010.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0009.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00011.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0010.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00012.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0011.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00013.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0012.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00014.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0013.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00015.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0014.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00016.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0015.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00017.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0016.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00018.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0017.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00019.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0018.jpg,MIT
+train/Scorch and dry leaf/Dwarf_White_Bauhinia__kaggleflower__00020.jpg,Scorch and dry leaf,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/death_leaf/0019.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00021.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0000.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00022.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0001.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00023.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0002.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00024.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0003.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00025.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0004.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00026.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0005.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00027.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0006.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00028.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0007.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00029.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0008.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00030.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0009.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00031.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0010.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00032.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0011.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00033.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0012.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00034.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0013.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00035.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0014.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00036.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0015.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00037.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0016.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00038.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0017.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00039.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0018.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00040.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0019.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00041.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0020.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00042.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0021.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00043.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0022.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00044.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0023.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00045.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0024.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00046.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0025.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00047.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0026.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00048.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0027.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00049.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0028.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00050.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0029.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00051.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0030.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00052.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0031.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00053.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0032.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00054.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0033.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00055.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0034.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00056.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0035.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00057.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0036.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00058.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0037.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00059.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0038.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00060.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0039.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00061.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0040.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00062.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0041.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00063.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0042.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00064.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0043.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00065.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0044.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00066.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0045.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00067.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0046.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00068.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0047.jpg,MIT
+train/Healthy/Dwarf_White_Bauhinia__kaggleflower__00069.jpg,Healthy,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/healthy/0048.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00070.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0000.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00071.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0001.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00072.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0002.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00073.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0003.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00074.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0004.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00075.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0005.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00076.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0006.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00077.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0007.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00078.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0008.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00079.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0009.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00080.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0010.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00081.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0011.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00082.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0012.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00083.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0013.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00084.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0014.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00085.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0015.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00086.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0016.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00087.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0017.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00088.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0018.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00089.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0019.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00090.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0020.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00091.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0021.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00092.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0022.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00093.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0023.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00094.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0024.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00095.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0025.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00096.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0026.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00097.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0027.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00098.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0028.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00099.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0029.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00100.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0030.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00101.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0031.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00102.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0032.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00103.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0033.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00104.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0034.jpg,MIT
+train/Yellowing/Dwarf_White_Bauhinia__kaggleflower__00105.jpg,Yellowing,Dwarf_White_Bauhinia,kaggleflower,dwarf_white_bauhinia/yld/0035.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00001.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0000.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00002.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0001.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00003.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0002.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00004.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0003.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00005.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0004.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00006.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0005.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00007.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0006.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00008.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0007.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00009.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0008.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00010.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0010.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00011.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0011.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00012.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0013.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00013.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0014.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00014.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0018.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00015.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0019.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00016.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0021.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00017.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0024.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00018.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0026.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00019.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0028.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00020.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0029.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00021.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0030.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00022.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0032.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00023.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0033.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00024.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0034.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00025.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0035.jpg,MIT
+train/Yellowing/Chinese_Hibiscus__kaggleflower__00026.jpg,Yellowing,Chinese_Hibiscus,kaggleflower,hibiscus/blight/0037.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00027.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0000.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00028.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0001.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00029.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0002.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00030.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0003.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00031.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0004.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00032.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0005.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00033.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0006.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00034.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0007.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00035.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0008.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00036.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0009.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00037.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0010.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00038.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0011.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00039.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0012.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00040.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0013.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00041.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0014.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00042.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0015.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00043.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0016.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00044.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0017.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00045.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0018.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00046.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0019.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00047.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0020.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00048.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0021.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00049.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0022.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00050.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0023.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00051.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0024.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00052.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0025.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00053.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0026.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00054.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0027.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00055.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0028.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00056.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0029.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00057.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0030.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00058.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0031.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00059.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0032.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00060.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0033.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00061.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0034.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00062.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0035.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00063.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0036.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00064.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0037.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00065.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0038.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00066.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0039.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00067.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0040.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00068.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0041.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00069.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0042.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00070.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0043.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00071.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0044.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00072.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0045.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00073.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0046.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00074.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0047.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00075.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0048.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00076.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0049.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00077.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0050.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00078.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/death_leaf/0051.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00079.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0000.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00080.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0001.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00081.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0002.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00082.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0003.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00083.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0004.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00084.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0005.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00085.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0006.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00086.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0007.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00087.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0008.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00088.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0009.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00089.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0010.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00090.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0011.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00091.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0012.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00092.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0013.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00093.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0014.jpg,MIT
+train/Healthy/Chinese_Hibiscus__kaggleflower__00094.jpg,Healthy,Chinese_Hibiscus,kaggleflower,hibiscus/healthy/0015.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00095.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0000.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00096.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0001.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00097.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0002.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00098.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0003.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00099.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0004.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00100.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0005.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00101.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0006.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00102.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0007.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00103.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0008.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00104.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0009.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00105.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0010.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00106.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0011.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00107.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0012.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00108.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0013.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00109.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0014.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00110.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0015.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00111.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0016.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00112.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0017.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00113.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0018.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00114.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0019.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00115.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0020.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00116.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0021.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00117.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0022.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00118.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0023.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00119.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0024.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00120.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0025.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00121.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0026.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00122.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0027.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00123.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0028.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00124.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0029.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00125.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0030.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00126.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0031.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00127.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0032.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00128.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0033.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00129.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0034.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00130.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0035.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00131.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0036.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00132.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0037.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00133.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0038.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00134.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0039.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00135.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0040.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00136.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0041.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00137.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0042.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00138.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0043.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00139.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0044.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00140.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0045.jpg,MIT
+train/Scorch and dry leaf/Chinese_Hibiscus__kaggleflower__00141.jpg,Scorch and dry leaf,Chinese_Hibiscus,kaggleflower,hibiscus/scorch/0046.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00001.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0000.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00002.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0001.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00003.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0002.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00004.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0003.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00005.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0004.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00006.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0005.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00007.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0006.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00008.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0007.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00009.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0008.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00010.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0009.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00011.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0010.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00012.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0011.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00013.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0012.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00014.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0013.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00015.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0014.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00016.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0015.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00017.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0016.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00018.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0017.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00019.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0018.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00020.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0019.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00021.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0020.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00022.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0021.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00023.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0022.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00024.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0023.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00025.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0024.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00026.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0025.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00027.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0026.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00028.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0027.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00029.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0028.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00030.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0029.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00031.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0030.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00032.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0031.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00033.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0032.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00034.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0033.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00035.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0034.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00036.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0035.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00037.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0036.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00038.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0037.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00039.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0038.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00040.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0039.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00041.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0040.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00042.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0041.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00043.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0042.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00044.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0043.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00045.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0044.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00046.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0045.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00047.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0046.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00048.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0047.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00049.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0048.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00050.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0049.jpg,MIT
+train/Leaf blight/Night_flowering_Jasmine_Parijat__kaggleflower__00051.jpg,Leaf blight,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/early_blight/0050.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00052.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0000.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00053.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0001.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00054.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0002.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00055.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0003.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00056.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0004.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00057.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0005.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00058.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0006.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00059.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0007.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00060.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0008.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00061.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0009.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00062.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0010.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00063.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0011.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00064.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0012.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00065.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0013.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00066.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0014.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00067.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0015.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00068.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0016.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00069.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0017.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00070.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0018.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00071.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0019.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00072.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0020.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00073.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0021.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00074.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0022.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00075.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0023.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00076.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0024.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00077.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0025.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00078.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0026.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00079.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0027.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00080.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0028.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00081.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0029.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00082.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0030.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00083.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0031.jpg,MIT
+train/Healthy/Night_flowering_Jasmine_Parijat__kaggleflower__00084.jpg,Healthy,Night_flowering_Jasmine_Parijat,kaggleflower,night_flowering_jasmine/healthy/0032.jpg,MIT
+train/Yellowing/Rose__kaggleflower__00001.jpg,Yellowing,Rose,kaggleflower,rose/blight/0030.jpg,MIT
+train/Yellowing/Rose__kaggleflower__00002.jpg,Yellowing,Rose,kaggleflower,rose/blight/0044.jpg,MIT
+train/Yellowing/Rose__kaggleflower__00003.jpg,Yellowing,Rose,kaggleflower,rose/blight/0048.jpg,MIT
+train/Yellowing/Rose__kaggleflower__00004.jpg,Yellowing,Rose,kaggleflower,rose/blight/0052.jpg,MIT
+train/Yellowing/Rose__kaggleflower__00005.jpg,Yellowing,Rose,kaggleflower,rose/blight/0060.jpg,MIT
+train/Healthy/Rose__kaggleflower__00006.jpg,Healthy,Rose,kaggleflower,rose/healthy/0000.jpg,MIT
+train/Healthy/Rose__kaggleflower__00007.jpg,Healthy,Rose,kaggleflower,rose/healthy/0001.jpg,MIT
+train/Healthy/Rose__kaggleflower__00008.jpg,Healthy,Rose,kaggleflower,rose/healthy/0002.jpg,MIT
+train/Healthy/Rose__kaggleflower__00009.jpg,Healthy,Rose,kaggleflower,rose/healthy/0003.jpg,MIT
+train/Healthy/Rose__kaggleflower__00010.jpg,Healthy,Rose,kaggleflower,rose/healthy/0004.jpg,MIT
+train/Healthy/Rose__kaggleflower__00011.jpg,Healthy,Rose,kaggleflower,rose/healthy/0005.jpg,MIT
+train/Healthy/Rose__kaggleflower__00012.jpg,Healthy,Rose,kaggleflower,rose/healthy/0006.jpg,MIT
+train/Healthy/Rose__kaggleflower__00013.jpg,Healthy,Rose,kaggleflower,rose/healthy/0007.jpg,MIT
+train/Healthy/Rose__kaggleflower__00014.jpg,Healthy,Rose,kaggleflower,rose/healthy/0008.jpg,MIT
+train/Healthy/Rose__kaggleflower__00015.jpg,Healthy,Rose,kaggleflower,rose/healthy/0009.jpg,MIT
+train/Healthy/Rose__kaggleflower__00016.jpg,Healthy,Rose,kaggleflower,rose/healthy/0010.jpg,MIT
+train/Healthy/Rose__kaggleflower__00017.jpg,Healthy,Rose,kaggleflower,rose/healthy/0011.jpg,MIT
+train/Healthy/Rose__kaggleflower__00018.jpg,Healthy,Rose,kaggleflower,rose/healthy/0012.jpg,MIT
+train/Healthy/Rose__kaggleflower__00019.jpg,Healthy,Rose,kaggleflower,rose/healthy/0013.jpg,MIT
+train/Healthy/Rose__kaggleflower__00020.jpg,Healthy,Rose,kaggleflower,rose/healthy/0014.jpg,MIT
+train/Healthy/Rose__kaggleflower__00021.jpg,Healthy,Rose,kaggleflower,rose/healthy/0015.jpg,MIT
+train/Healthy/Rose__kaggleflower__00022.jpg,Healthy,Rose,kaggleflower,rose/healthy/0016.jpg,MIT
+train/Healthy/Rose__kaggleflower__00023.jpg,Healthy,Rose,kaggleflower,rose/healthy/0017.jpg,MIT
+train/Healthy/Rose__kaggleflower__00024.jpg,Healthy,Rose,kaggleflower,rose/healthy/0018.jpg,MIT
+train/Healthy/Rose__kaggleflower__00025.jpg,Healthy,Rose,kaggleflower,rose/healthy/0019.jpg,MIT
+train/Healthy/Rose__kaggleflower__00026.jpg,Healthy,Rose,kaggleflower,rose/healthy/0020.jpg,MIT
+train/Healthy/Rose__kaggleflower__00027.jpg,Healthy,Rose,kaggleflower,rose/healthy/0021.jpg,MIT
+train/Healthy/Rose__kaggleflower__00028.jpg,Healthy,Rose,kaggleflower,rose/healthy/0022.jpg,MIT
+train/Healthy/Rose__kaggleflower__00029.jpg,Healthy,Rose,kaggleflower,rose/healthy/0023.jpg,MIT
+train/Healthy/Rose__kaggleflower__00030.jpg,Healthy,Rose,kaggleflower,rose/healthy/0024.jpg,MIT
+train/Healthy/Rose__kaggleflower__00031.jpg,Healthy,Rose,kaggleflower,rose/healthy/0025.jpg,MIT
+train/Healthy/Rose__kaggleflower__00032.jpg,Healthy,Rose,kaggleflower,rose/healthy/0026.jpg,MIT
+train/Healthy/Rose__kaggleflower__00033.jpg,Healthy,Rose,kaggleflower,rose/healthy/0027.jpg,MIT
+train/Healthy/Rose__kaggleflower__00034.jpg,Healthy,Rose,kaggleflower,rose/healthy/0028.jpg,MIT
+train/Healthy/Rose__kaggleflower__00035.jpg,Healthy,Rose,kaggleflower,rose/healthy/0029.jpg,MIT
+train/Healthy/Rose__kaggleflower__00036.jpg,Healthy,Rose,kaggleflower,rose/healthy/0030.jpg,MIT
+train/Healthy/Rose__kaggleflower__00037.jpg,Healthy,Rose,kaggleflower,rose/healthy/0031.jpg,MIT
+train/Healthy/Rose__kaggleflower__00038.jpg,Healthy,Rose,kaggleflower,rose/healthy/0032.jpg,MIT
+train/Healthy/Rose__kaggleflower__00039.jpg,Healthy,Rose,kaggleflower,rose/healthy/0033.jpg,MIT
+train/Healthy/Rose__kaggleflower__00040.jpg,Healthy,Rose,kaggleflower,rose/healthy/0034.jpg,MIT
+train/Healthy/Rose__kaggleflower__00041.jpg,Healthy,Rose,kaggleflower,rose/healthy/0035.jpg,MIT
+train/Healthy/Rose__kaggleflower__00042.jpg,Healthy,Rose,kaggleflower,rose/healthy/0036.jpg,MIT
+train/Healthy/Rose__kaggleflower__00043.jpg,Healthy,Rose,kaggleflower,rose/healthy/0037.jpg,MIT
+train/Healthy/Rose__kaggleflower__00044.jpg,Healthy,Rose,kaggleflower,rose/healthy/0038.jpg,MIT
+train/Healthy/Rose__kaggleflower__00045.jpg,Healthy,Rose,kaggleflower,rose/healthy/0039.jpg,MIT
+train/Healthy/Rose__kaggleflower__00046.jpg,Healthy,Rose,kaggleflower,rose/healthy/0040.jpg,MIT
+train/Healthy/Rose__kaggleflower__00047.jpg,Healthy,Rose,kaggleflower,rose/healthy/0041.jpg,MIT
+train/Healthy/Rose__kaggleflower__00048.jpg,Healthy,Rose,kaggleflower,rose/healthy/0042.jpg,MIT

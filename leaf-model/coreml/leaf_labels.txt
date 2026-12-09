@@ -1,0 +1,14 @@
+Downy mildew
+Healthy
+Insect chewing damage
+Leaf blight
+Leaf curl
+Leaf spot
+Mosaic virus
+Not a leaf or unclear
+Powdery mildew
+Rot and wilt
+Rust
+Scorch and dry leaf
+Visible pests
+Yellowing

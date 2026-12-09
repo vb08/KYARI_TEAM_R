@@ -1,0 +1,9 @@
+plant,problem,action,new_class,photos,reason
+Indian Holy Basil (Tulsi),Web blight,exclude,,205,mostly healthy-looking leaves with a hole or bite; teaches hole = blight and clashes with Insect chewing (problems 4+5)
+Neem,Web blight,exclude,,205,same as Tulsi web blight
+Kalanchoe pinnata,Web blight,exclude,,212,same as Tulsi web blight
+Grape,Black rot,exclude,,58,includes posters/slides with text; crop not in app
+Betel,Leaf rot,exclude,,250,whole-plant field shots with symptoms barely visible
+Kalanchoe pinnata,Yellow blight,exclude,,172,yellow leaves with a rotten tip: mixes Yellowing Rot and Blight
+Jackfruit,Blight,relabel,Scorch and dry leaf,182,only brown dry edges and tips: looks like scorch
+Lemon,Bacterial blight,exclude,,122,yellow curled and spotted mixed: no single clear symptom
